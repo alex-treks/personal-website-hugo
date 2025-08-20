@@ -7,6 +7,12 @@
   <meta name="description" content="Software engineer and data scientist portfolio, blog, projects, CV, and contact." />
   <style>
     /* ========= CSS Reset & Base ========= */
+
+  .mono {
+    text-indent: 2em;   /* change the value to control the indent */
+    line-height: 1.6;   /* optional: improves readability */
+  }
+
     *,*::before,*::after{box-sizing:border-box}
     html:focus-within{scroll-behavior:smooth}
     html,body{height:100%}
@@ -148,10 +154,12 @@
       <div class="container grid">
         <div>
           <h1 class="title">👋 Hello, I am <span class="name">Alex</span></h1>
-          <p class="lead">I am a software engineer and data scientist fluent in Python, Go, SQL, Swift and C++, with over a decade of experience building fast, reliable data pipelines.</p>
-          <p>I currently work at <a href="https://www.hudsonrivertrading.com" target="_blank" rel="noreferrer">Hudson River Trading</a> where I engineer high performance systems to process massive volumes of trading and research data to fuel machine learning models.</p>
-          <p>Before that, I built core data infrastructure at <a href="https://www.americanexpress.com" target="_blank" rel="noreferrer">American Express</a> and worked on analytics heavy tools for the financial industry at <a href="https://mastercard.com" target="_blank" rel="noreferrer">Mastercard</a>. I work across cloud platforms like <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">AWS</a> and <a href="https://cloud.google.com" target="_blank" rel="noreferrer">GCP</a>, using tools like <a href="https://airflow.apache.org" target="_blank" rel="noreferrer">Airflow</a>, <a href="https://aws.amazon.com/glue/" target="_blank" rel="noreferrer">Glue</a>, and <a href="https://cloud.google.com/bigquery" target="_blank" rel="noreferrer">BigQuery</a>.</p>
-          <p>Outside of work, I blog and publish about Random Matrix Theory, compressed sensing, and information theory.</p>
+          <p class="mono"> I'm a software engineer & data scientist fluent in <b>Python</b>, <b>Go</b>, <b>SQL</b>, <b>Swift</b> and <b>C++</b>, with over a decade of experience in building fast, reliable data pipelines.</p>
+ <p class="mono">I currently work at <b>Hudson River Trading</b> where I engineer high-performance systems to process massive volumes of trading and research data to fuel our machine learning AI models.
+Before that, I built core data infrastructure at <b>American Express</b> and tackled analytics-heavy tools for the financial industry at <b>Mastercard</b>. </p>  
+ <p class="mono">My work is rooted in cloud-native platforms like <b>AWS</b> and <b>GCP</b>, and powered by tools like <b>Airflow</b>, <b>Glue</b>, and <b>BigQuery</b>.</p>
+ <p class="mono">Outside of work, I blog & publish academic papers about topics concerning Random Matrix Theory, Machine Learning techniques for Compressed Sensing, and Information Theory amongst other things.</p>
+ <p class="mono">I received my <b>Bachelor’s degree</b> from The University of Pennsylvania, <b>M.S.</b> from the University of Texas at Austin, and my <b>PhD</b> in Computer Science from Yale University.</p>
           <div class="actions">
             <a class="btn primary" href="#projects">Explore projects</a>
             <a class="btn ghost" href="#contact">Contact me</a>
@@ -194,13 +202,10 @@
         <form action="#" method="post" novalidate>
           <div class="grid-2">
             <div>
-              <label for="first">First name *</label>
+              <label for="first">Name *</label>
               <input id="first" name="first" type="text" autocomplete="given-name" required>
             </div>
-            <div>
-              <label for="last">Last name *</label>
-              <input id="last" name="last" type="text" autocomplete="family-name" required>
-            </div>
+
           </div>
           <div>
             <label for="email">Email *</label>
