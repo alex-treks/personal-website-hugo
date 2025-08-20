@@ -1,0 +1,4 @@
+baseURL = "https://alex-treks.github.io/personal-website-hugo/"
+languageCode = "en-us"
+title = "Personal Website"
+theme = "personal-template"
